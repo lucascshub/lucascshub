@@ -27,4 +27,4 @@ I'm strengthening my programming fundamentals through structured learning, codin
 
 ### Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/lucas--cs) |
+[LinkedIn](https://www.linkedin.com/in/lucas--cs) 
